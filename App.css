@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.landing-page {
+  background-image: url("https://images.unsplash.com/photo-1416879595882-3373a0480b5b");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.landing-content {
+  background: rgba(255,255,255,0.85);
+  padding: 40px;
+  border-radius: 12px;
+}
+
+button {
+  padding: 12px 25px;
+  background: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
